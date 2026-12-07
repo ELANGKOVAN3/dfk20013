@@ -1,0 +1,22 @@
+LA1B NOTES — My development environment
+Name / class: ELANGKOVAN A/L RAVI / DIT2C
+
+1. Software and its purpose
+VS Code                 : To edit codes and to make our own website html code css.
+Live Server (extension) : To test the website how it works icons and more.
+Browser + DevTools      : Browser + DevTools use to edit codes like html in browser
+XAMPP (Apache)          : Xampp (Apache) allows computer ro run website locally and for create and manage database
+Bootstrap CSS + JS      : Bootstrap css use for website design, colours. For Bootsrap js use for interactive features such as dropdown modals and more.
+Bootstrap Icons         : Bootsrap provide ready mades icons for website such as search use and more.
+
+2. Live Server vs Apache (XAMPP)
+Live Server address     : http://127.0.0.1:5500/index.html
+Apache address          : http://localhost/dfk20013/LA1B/
+masa.php on Apache      : works perfect
+masa.php on Live Server : Live server does not support.
+
+3. CDN vs local copy
+CDN bootstrap.min.css blocked, my page looked : Unstyled or plain html.
+Local css/bootstrap.min.css, my page looked   : styled perfectly with bootstrap design.
+One good point of a CDN                       : No need to download files can loads from an online server.
+One good point of a local copy                : works without internet connection doesnt need online server.
