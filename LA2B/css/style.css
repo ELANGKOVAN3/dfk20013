@@ -8,7 +8,7 @@
 
 
    /* CSS variables: change the department colours here only */
-   .hero {
+   :root {
      --jtmk-biru: #0b3d91;
      --jtmk-biru-2: #1565c0;
      --jtmk-hijau: #00897b;
